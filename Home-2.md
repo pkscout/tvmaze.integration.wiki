@@ -1,3 +1,4 @@
+# TVMaze Integration
 This script manages some DVR management tasks with help from data from TVMaze.  On supported DVRs, it will currently:
 
 * take list of TVMaze Show IDs and schedule recurring recordings (i.e. Tivo OnePass)
