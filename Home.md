@@ -122,7 +122,7 @@ If you have a TV Maze subscription (any level), you can use your tags to try and
 
 ### Marking a Recording as Acquired on TV Maze
 ```
-    python3 execute.py -a aquired -r 3492
+    python3 execute.py -a acquired -r 3492
 ```
 
 ### Changing How Recurring Recordings Are Saved
